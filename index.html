@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Color Box Toggle</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body
+    class="bg-gray-100 min-h-screen flex flex-col items-center justify-center"
+  >
+    <h1 class="text-2xl font-bold mb-6">Playing Color Box — Toggle Colors</h1>
+    <p class="mb-6 text-gray-700">
+      Click a box: all boxes will change to that color. Click it again to
+      restore original colors.
+    </p>
+
+    <div id="grid" class="grid grid-cols-2 gap-6">
+      <div
+        class="box w-32 h-32 flex items-center justify-center text-white font-semibold cursor-pointer rounded-lg shadow-lg"
+        data-color="red"
+        data-original="bg-red-500"
+      >
+        Red
+      </div>
+      <div
+        class="box w-32 h-32 flex items-center justify-center text-white font-semibold cursor-pointer rounded-lg shadow-lg"
+        data-color="yellow"
+        data-original="bg-yellow-400"
+      >
+        Yellow
+      </div>
+      <div
+        class="box w-32 h-32 flex items-center justify-center text-white font-semibold cursor-pointer rounded-lg shadow-lg"
+        data-color="cyan"
+        data-original="bg-cyan-500"
+      >
+        Aqua
+      </div>
+      <div
+        class="box w-32 h-32 flex items-center justify-center text-white font-semibold cursor-pointer rounded-lg shadow-lg"
+        data-color="purple"
+        data-original="bg-purple-500"
+      >
+        Purple
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
